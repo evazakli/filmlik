@@ -23,7 +23,7 @@ const GENRES = [
   'Action', 'Adventure', 'Animation', 'Biography', 'Comedy', 'Crime',
   'Documentary', 'Drama', 'Family', 'Fantasy', 'Film-Noir', 'History',
   'Horror', 'Music', 'Musical', 'Mystery', 'Romance', 'Sci-Fi',
-  'Sport', 'Thriller', 'War', 'Western'
+  'Sport', 'Thriller', 'War', 'Western', 'Turkish'
 ];
 const IMG_PREFIX = 'https://m.media-amazon.com/images/M/';
 const IMG_SUFFIX = '._V1_QL85_UX500_.jpg';

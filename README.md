@@ -3,31 +3,31 @@
 ![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Modern CSS](https://img.shields.io/badge/CSS-OKLCH%20%26%20View%20Transitions-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2026%20Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![IMDb Dataset](https://img.shields.io/badge/IMDb%20Havuzu-69.028%20Film-F5C518?style=flat-square&logo=imdb&logoColor=black)
+![IMDb Dataset](https://img.shields.io/badge/IMDb%20Havuzu-20.838%20Seçkin%20Film-F5C518?style=flat-square&logo=imdb&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Ready-222222?style=flat-square&logo=githubpages&logoColor=white)
 
 ![filmlik](og-preview.jpg)
 
 **"Bu akşam ne izlesem?"** sorusunu karmaşık menüler, reklamlar ve algoritma önyargıları olmadan çözen; ultra-minimalist, görsel ve işitsel olarak şaşırtıcı bir sinema keşif uygulaması: **filmlik**.
 
-Uygulama açıldığında kullanıcıyı hiçbir metin kalabalığı olmadan yalnızca karanlık bir uzay boşluğu, etkileşimli yıldız alanı, üst filtre kapsülleri ve merkezdeki **"FİLM SEÇ"** butonu karşılar. Puan filtresine dokunulmadığında varsayılan olarak **IMDb puanı 7.0 ve üzeri (`7.0 – 10`)** olan **18.193** film arasından seçim yapılır; kullanıcı dilerse `0 – 10` çizgisi üzerindeki iki tutamacı daraltıp genişleterek istediği puan aralığındaki (**toplam 69.028 film** içinden) yapımları keşfedebilir.
+Uygulama açıldığında kullanıcıyı hiçbir metin kalabalığı olmadan yalnızca karanlık bir uzay boşluğu, etkileşimli yıldız alanı, üst filtre kapsülleri ve merkezdeki **"FİLM SEÇ"** butonu karşılar. Puan filtresine dokunulmadığında varsayılan olarak **IMDb puanı 7.0 ve üzeri (`7.0 – 10`)** olan **7.247** film arasından seçim yapılır; kullanıcı dilerse `0 – 10` çizgisi üzerindeki iki tutamacı daraltıp genişleterek istediği puan aralığındaki (**toplam 20.838 seçkin film**, **879 Yerli** yapım dahil) filmleri keşfedebilir.
 
 ---
 
 ## ✨ Öne Çıkan Özellikler
 
-### 1. 🏆 Dev IMDb Veri Havuzu (69.028 Film)
-- IMDb üzerinden kazınarak oluşturulan veri seti, `1.0` ile `9.7` arasında puanlanmış **69.028 gerçek filmi** içerir (`7.0+` puanlı **18.193** film, `5.0 – 6.9` arası **37.854** film, `5.0` altı **12.981** film).
+### 1. 🏆 Seçkin IMDb Veri Havuzu (20.838 Film · 879 Yerli)
+- IMDb resmi oy ve puan verileriyle kalite filtresinden geçirilen veri seti, `1.0` ile `9.3` arasında puanlanmış **20.838 seçkin ve doğrulanmış filmi** içerir (`7.0+` puanlı **7.247** film, `5.0 – 6.9` arası **12.079** film, `5.0` altı **1.512** film). Düşük oylu/belirsiz yapımlar ve yalnızca yerel düzeyde kalan bölgesel şişirilmiş puanlı filmler elenmiştir; Türkiye yapımı **`879` Yerli film** (`296` tanesi `7.0+` puanlı) özel **`Yerli`** kategorisinde toplanmıştır.
 - Her film kaydında; **Türkçe/yerel başlık**, **orijinal başlık**, **yayın yılı**, **süre (dk)**, **IMDb puanı**, **film türleri**, **konu özeti**, **yönetmen**, **başrol oyuncuları**, **yüksek çözünürlüklü afiş** ve doğrudan **IMDb bağlantı kimliği (`tt...`)** yer alır.
 
 ### 2. 🎲 %100 Adil, Kriptografik Rastgelelik
 - Standart `Math.random()` yerine tarayıcının kriptografik rastgele sayı üreteci (`window.crypto.getRandomValues`) ve *rejection sampling* (modulo sapmasını sıfırlayan örnekleme) kullanılır.
 - Seçilen havuz içerisindeki her filmin önerilme olasılığı matematiksel olarak birebir eşittir.
 
-### 3. 🎭 İsteğe Bağlı Tür, Yıl (`1915 – 2027`) ve Çift Uçlu IMDb Puan Çizgisi (`0 – 10`) Filtreleme
-- **Tür Seçimi (22 Kategori)**: Kullanıcı dilerse **"Tüm Türler"** seçeneğiyle tamamen sürpriz bir film çekebilir veya aşağıdaki 22 kategoriden birini seçebilir:
+### 3. 🎭 İsteğe Bağlı Tür, Yıl (`1911 – 2026`) ve Çift Uçlu IMDb Puan Çizgisi (`0 – 10`) Filtreleme
+- **Tür Seçimi (23 Kategori — `Yerli` Dahil)**: Kullanıcı dilerse **"Tüm Türler"** seçeneğiyle tamamen sürpriz bir film çekebilir veya aşağıdaki kategorilerden (özel **`Yerli`** — `879` Türkiye yapımı film dahil) birini seçebilir:
   > *Aksiyon, Macera, Animasyon, Biyografi, Komedi, Suç, Belgesel, Dram, Aile, Fantastik, Kara Film (Noir), Tarih, Korku, Müzik, Müzikal, Gizem, Romantik, Bilim Kurgu, Spor, Gerilim, Savaş, Western.*
-- **Yıl Aralığı Filtresi (`1915 – 2027`)**: Başlangıç ve bitiş yılı seçicileriyle (örneğin `1950 – 2026`, `1990 – 2010` veya `2020 – 2026`) yalnızca istenen dönemdeki filmler arasından öneri alınabilir.
+- **Yıl Aralığı Filtresi (`1911 – 2026`)**: Başlangıç ve bitiş yılı seçicileriyle (örneğin `1950 – 2026`, `1990 – 2010` veya `2020 – 2026`) yalnızca istenen dönemdeki filmler arasından öneri alınabilir.
 - **Çift Uçlu IMDb Puan Çizgisi (`0 – 10`)**: Çizgi üzerindeki iki nokta sağa/sola kaydırılarak puan aralığı daraltılıp genişletilebilir (örneğin `3.0 – 7.0` veya `7.0 – 10`). Filtreye dokunulmazsa varsayılan olarak **`7.0 – 10`** aralığı seçilidir.
 
 ### 4. ⚡ Butona Basıldığında Devreye Giren 3 Farklı Görsel Şov
@@ -57,10 +57,10 @@ film_oneri/
 ├── style.css             # @layer mimarisi, OKLCH renk sistemi, fizik tabanlı yay animasyonları
 ├── app.js                # Kriptografik rastgelelik motoru, 3D Canvas, Web Audio API sentezleyici
 ├── data/
-│   ├── index.js          # 69.028 filmin sıkıştırılmış ikili (TypedArray) filtre indeksi (~295 KB)
-│   └── s/0.js..345.js    # İhtiyaç anında (on-demand) yüklenen 200'er filmlik veri parçaları (shards)
+│   ├── index.js          # 20.838 filmin sıkıştırılmış ikili (TypedArray) filtre indeksi (~97 KB)
+│   └── s/0.js..104.js    # İhtiyaç anında (on-demand) yüklenen 200'er filmlik veri parçaları (shards)
 ├── tools/
-│   └── build-data.mjs    # Ham film verisini indeks ve 346 parçaya bölen derleme betiği
+│   └── build-data.mjs    # Ham film verisini indeks ve 105 parçaya bölen derleme betiği
 ├── favicon.svg           # Vektörel sekme ikonu (Favicon)
 ├── favicon.png           # 64x64 sekme ikonu
 ├── apple-touch-icon.png  # 180x180 mobil ana ekran ikonu

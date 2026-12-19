@@ -25,7 +25,8 @@ const GENRE_TR_MAP = {
   'Sport': 'Spor',
   'Thriller': 'Gerilim',
   'War': 'Savaş',
-  'Western': 'Western'
+  'Western': 'Western',
+  'Turkish': 'Yerli'
 };
 
 const GENRE_THEME_PALETTES = {
@@ -39,7 +40,8 @@ const GENRE_THEME_PALETTES = {
   'Animation': ['oklch(0.80 0.19 145)', 'oklch(0.76 0.20 65)',  'oklch(0.75 0.19 230)'],
   'Thriller':  ['oklch(0.75 0.18 195)', 'oklch(0.68 0.22 25)',  'oklch(0.78 0.18 85)'],
   'Film-Noir': ['oklch(0.84 0.06 85)',  'oklch(0.70 0.12 55)',  'oklch(0.72 0.08 250)'],
-  'Western':   ['oklch(0.77 0.18 60)',  'oklch(0.68 0.19 35)',  'oklch(0.80 0.15 90)']
+  'Western':   ['oklch(0.77 0.18 60)',  'oklch(0.68 0.19 35)',  'oklch(0.80 0.15 90)'],
+  'Turkish':   ['oklch(0.68 0.23 25)',  'oklch(0.82 0.16 70)',  'oklch(0.92 0.04 25)']
 };
 
 // Discrete display transition feature detection (modern-web-guidance: animate-element-entry-exit)
@@ -663,8 +665,8 @@ function populateYearSelects() {
   const toEl = document.getElementById('year-to-select');
   if (!fromEl || !toEl) return;
 
-  const minYear = 1915;
-  const maxYear = 2027;
+  const minYear = 1911;
+  const maxYear = 2026;
 
   const fromFrag = document.createDocumentFragment();
   for (let y = minYear; y <= maxYear; y++) {
@@ -815,8 +817,8 @@ function readFilters() {
   const maxRatingEl = document.getElementById('rating-max-slider');
 
   const genre = (selectEl && selectEl.value) || 'all';
-  const y1 = Number(fromEl?.value) || 1915;
-  const y2 = Number(toEl?.value) || 2027;
+  const y1 = Number(fromEl?.value) || 1911;
+  const y2 = Number(toEl?.value) || 2026;
   const r1 = parseFloat(minRatingEl?.value);
   const r2 = parseFloat(maxRatingEl?.value);
   const rA = Number.isNaN(r1) ? 7.0 : r1;
